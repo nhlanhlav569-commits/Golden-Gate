@@ -1,5 +1,5 @@
 
-# GOLDEN GATE
+# GOLDEN Gate 
 
 ### Building a Trusted South African Beauty E-Commerce Business
 
